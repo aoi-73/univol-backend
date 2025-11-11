@@ -1,0 +1,19 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Archivos de bytes compilados
+*.pyc
+__pycache__/
+
+# Archivos de variables de entorno
+.env
+
+# Archivos de compilación
+build/
+dist/
